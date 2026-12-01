@@ -27,6 +27,8 @@ if SHIELD_MIX_DONGLE
         default y
     config ZMK_SPLIT_ROLE_CENTRAL
         default y
+    config ZMK_POINTING
+        default y
     # Number of BLE peripherals = 2 (left + right halves)
     config ZMK_SPLIT_BLE_CENTRAL_PERIPHERALS
         default 2

@@ -78,6 +78,10 @@
     };
 };
 
+&glidepoint_split {
+    device = <&glidepoint>;
+};
+
 &right_encoder {
     status = "okay";
 };
