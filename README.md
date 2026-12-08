@@ -221,6 +221,11 @@ CONFIG_INPUT_THREAD_STACK_SIZE=2048
 CONFIG_ZMK_STUDIO=y
 CONFIG_ZMK_STUDIO_LOCKING=n
 CONFIG_ZMK_STUDIO_LOCK_ON_DISCONNECT=n
+
+CONFIG_ZMK_STATUS_ADVERTISEMENT=y          # Prospector Scanner status broadcast
+CONFIG_ZMK_STATUS_ADV_KEYBOARD_NAME="MIX"
+CONFIG_ZMK_STATUS_ADV_CENTRAL_SIDE="RIGHT"
+CONFIG_ZMK_SPLIT_BLE_CENTRAL_BATTERY_LEVEL_FETCHING=y
 ```
 
 ### Build targets
@@ -237,6 +242,7 @@ CONFIG_ZMK_STUDIO_LOCK_ON_DISCONNECT=n
 | --- | --- | --- |
 | [zmkfirmware/zmk](https://github.com/zmkfirmware/zmk) | `v0.3` | ZMK firmware |
 | [geeksville/cirque-input-module](https://github.com/geeksville/cirque-input-module) | `main` | Cirque Pinnacle trackpad driver |
+| [t-ogura/prospector-zmk-module](https://github.com/t-ogura/prospector-zmk-module) | `v2.2.3` | Status advertisement for the [Prospector Scanner](https://github.com/t-ogura/zmk-config-prospector) display |
 
 ---
 

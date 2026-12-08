@@ -2,6 +2,8 @@ manifest:
   remotes:
   - name: zmkfirmware
     url-base: https://github.com/zmkfirmware
+  - name: prospector
+    url-base: https://github.com/t-ogura
 
   projects:
   - name: zmk
@@ -12,5 +14,9 @@ manifest:
     url: https://github.com/geeksville/cirque-input-module
     revision: main
     path: modules/cirque-input-module
+  - name: prospector-zmk-module
+    remote: prospector
+    revision: v2.2.3
+    path: modules/prospector-zmk-module
   self:
     path: config
